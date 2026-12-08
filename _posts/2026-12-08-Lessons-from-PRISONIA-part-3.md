@@ -1,13 +1,13 @@
 ---
 layout: post
-postid: PO-260712-01
-permalink: /posts/2026-07-12-Lessons-from-PRISONIA-part-3.html
+postid: PO-261208-01
+permalink: /posts/2026-12-08-Lessons-from-PRISONIA-part-3.html
 type: post
 lang: en
 locale: en_US
 title: "Lessons from PRISONIA, part 3"
 description: "SapphireFS, PaneUI, Dingo tilemap system, SPITE npcs, SmartObjects"
-date: 2026-10-04T00:00:00+02:00
+date: 2026-12-08T02:00:00+02:00
 categories:
   - Post
 tags:
