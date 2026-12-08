@@ -31,15 +31,7 @@ export default function (eleventyConfig) {
 						</span>
 					</span>
 				</div>
-				<div class="image-frame-buttons">`;
-			if (!attrs.maximize || attrs.maximize === 'true') {
-				html += `<a class="image-frame-button rem2 bold grotesk" href="${vidPath}" title="Maximize the image">🖼️</a>`;
-	  		}
-			if (attrs.fullrespath) {
-				const fullresPath = attrs.fullrespath;
-				html += `<a class="image-frame-button rem2 bold grotesk" href="${fullresPath}" title="Full resolution">↗</a>`;
-			}
-			html += `</div></figure>`;
+			</figure>`;
 		});
 		html += '</div>';
 		return html;
